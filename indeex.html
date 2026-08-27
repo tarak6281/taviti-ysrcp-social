@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="te">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>తవిటి తారకరామారావు | సత్తెనపల్లి YSRCP సోషల్ మీడియా</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header>
+    <div class="brand">
+      <h1>తవిటి తారకరామారావు</h1>
+      <p>సత్తెనపల్లి YSRCP సోషల్ మీడియా</p>
+    </div>
+
+    <button id="loginBtn">లాగిన్</button>
+  </header>
+
+  <main>
+
+    <section class="hero">
+      <h2>ప్రజల మాట • ప్రజల కోసం</h2>
+      <p>తాజా సమాచారం, పోస్టులు మరియు ప్రజా స్పందన</p>
+    </section>
+
+    <section id="adminPanel" class="hidden">
+      <h2>అడ్మిన్ పోస్ట్</h2>
+
+      <textarea
+        id="postContent"
+        placeholder="మీ పోస్ట్ రాయండి..."
+      ></textarea>
+
+      <input
+        id="imageUrl"
+        type="url"
+        placeholder="చిత్ర URL (ఐచ్చికం)"
+      >
+
+      <button id="publishBtn">
+        పోస్ట్ ప్రచురించండి
+      </button>
+    </section>
+
+    <section>
+      <h2>తాజా పోస్టులు</h2>
+
+      <div id="posts">
+        <p>పోస్టులు లోడ్ అవుతున్నాయి...</p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>
+      © 2026 తవిటి తారకరామారావు
+      · సత్తెనపల్లి YSRCP సోషల్ మీడియా
+    </p>
+  </footer>
+
+  <script type="module" src="app.js"></script>
+
+</body>
+</html>
